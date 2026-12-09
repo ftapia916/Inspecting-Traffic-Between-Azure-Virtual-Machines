@@ -410,6 +410,10 @@ Connecting to VM1 and installing wireshark
 </p>
 <p>
 29
+
+<h2>Lessons Learned </h2>
+
+The purpose of this lab is for me to see how different protocols and ports are utilized in a network between devices. While this lab does not exactly allow me to troubleshoot, it still serves a purpose to gather information. While troubleshooting, I need to utilize different tools like Wireshark and the command line to see how traffic flows in a network through ports and protocols. Familiarity and an inquisitive mind are key to success!
 </p>
 <br />
 
